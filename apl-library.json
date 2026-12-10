@@ -3,7 +3,7 @@
  "package": "rendercv",
  "version": "1.0.0",
  "title": "مكتبة rendercv للغة APL",
- "description": "مكتبة rendercv للغة APL. كلمات عربية للغة APL تلف حزمة rendercv.",
+ "description": "بناء السير الذاتية بصيغة PDF بأسماء عربية: البيانات والتحويل.",
  "entry": "rendercv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
